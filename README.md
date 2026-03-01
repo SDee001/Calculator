@@ -1,4 +1,4 @@
-# Calculator written in "c"
+# Calculator written in "C"
 
 A simple, menu-driven calculator written in C. It performs basic arithmetic and intermediate math functions with a clean text-based interface.
 
